@@ -44,7 +44,9 @@
 
 ### 📌 Featured Projects
 
-- **[C&D Waste Classification (YOLOv8-seg + Mask R-CNN)](https://github.com/arunnidhi21)** — Instance segmentation on a synthetic 420-image dataset across 5 material classes
+- **[C&D Waste Instance Segmentation (YOLOv8-seg + Mask R-CNN)](https://github.com/arunnidhi21/cd_waste_segmentation)** — Instance segmentation on a synthetic 420-image dataset across 5 material classes
 - **[House Price Predictor](https://github.com/arunnidhi21/house-price-predictor)** — Linear Regression on area, bedrooms, age using scikit-learn
 - **[Titanic EDA](https://github.com/arunnidhi21/titanic-eda)** — Exploratory data analysis to find survival patterns
-- **[Iris Flower Classifier](https://github.com/arunnidhi21/iris-flower-classifier)** — KNN
+- **[Iris Flower Classifier](https://github.com/arunnidhi21/iris-flower-classifier)** — KNN classification with scikit-learn & Seaborn
+- **[Sentiment Analyzer](https://github.com/arunnidhi21)** — NLP-based sentiment classification
+- **[MNIST Digit Recognizer](https://github.com/arunnidhi21)** — Deep learning digit classification
