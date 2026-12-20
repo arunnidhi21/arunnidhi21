@@ -1,4 +1,4 @@
-# Hi 👋, I'm Arunnidhi K A
+# Hi, I'm Arunnidhi K A
 
 ### B.Tech AI & Data Science Student | Machine Learning | Computer Vision | Data Science
 
